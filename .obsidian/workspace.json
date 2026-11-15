@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "原始资料/截图笔记/量化理论.md",
+                "file": "原始资料/股票/股票大作手回忆录.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "量化理论"
+              "title": "股票大作手回忆录"
             }
           },
           {
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "量化",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -108,8 +108,7 @@
               "title": "书签"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -246,6 +245,9 @@
   },
   "active": "23cc3859aa09f614",
   "lastOpenFiles": [
+    "原始资料/截图笔记/量化理论.md",
+    "原始资料/股票/股票大作手回忆录.md",
+    "原始资料/股票",
     "原始资料/附件/Pasted image 20261115101903.png",
     "原始资料/附件/Pasted image 20261114185657.png",
     "原始资料/附件/Pasted image 20261114172059.png",
@@ -257,8 +259,6 @@
     "原始资料/附件/Pasted image 20261114161513.png",
     "原始资料/附件/Pasted image 20261114161421.png",
     "未命名 9.md",
-    "原始资料/截图笔记/量化理论.md",
-    "原始资料/附件/Pasted image 20261114155218.png",
     "原始资料/剪藏/大模型微调方法.md",
     "原始资料/剪藏/炒股周期论.md",
     "原始资料/每日笔记/2026/11月.md",
@@ -289,7 +289,6 @@
     "copilot/skills/copilot-fetch-x/SKILL.md",
     "copilot/skills/copilot-fetch-x/fetch-x.ps1",
     "copilot/skills/copilot-fetch-x/fetch-x.cmd",
-    "copilot/skills/copilot-fetch-x/fetch-x.sh",
     "copilot/skills/copilot-youtube-transcript/SKILL.md",
     "copilot/skills/copilot-read-pdf/SKILL.md",
     "未命名.canvas"
