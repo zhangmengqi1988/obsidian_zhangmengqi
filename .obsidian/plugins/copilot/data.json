@@ -380,7 +380,7 @@
     },
     "deviceProfiles": {
       "c3400091-1627-4eab-b550-ae7f15626c42": {
-        "claudeCliPath": "C:\\Users\\SZKJ-JS-13\\AppData\\Local\\Microsoft\\WinGet\\Links\\claude.exe"
+        "claudeCliPath": "C:\\Users\\SZKJ-JS-13\\AppData\\Local\\Temp\\WinGet\\Anthropic.ClaudeCode.2.1.330\\claude.exe"
       }
     }
   },
@@ -404,7 +404,7 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Use the default model (currently Opus 5 (1M context)) · $5/$25 per Mtok"
+        "description": "Use the default model (currently Opus 5.5) · $4/$20 per Mtok"
       },
       "configuredModelId": "14d9bf6a-1586-4c54-9f6c-7fb016714eca",
       "configuredAt": 1789631411301
@@ -423,7 +423,7 @@
       "providerId": "9b2a4b16-af19-48f0-baf4-6819e1e4d495",
       "info": {
         "id": "haiku",
-        "displayName": "gpt-5.6-sol",
+        "displayName": "gpt-6.1-terra",
         "description": "Custom Haiku model"
       },
       "configuredModelId": "844ba25e-1163-4bc6-9708-1ad8d850b55c",
@@ -442,12 +442,12 @@
     {
       "providerId": "9b2a4b16-af19-48f0-baf4-6819e1e4d495",
       "info": {
-        "id": "opus[1m]",
-        "displayName": "Opus (1M context)",
-        "description": "Opus 5 with 1M context · Best for everyday, complex tasks · $5/$25 per Mtok"
+        "id": "opus",
+        "displayName": "Opus",
+        "description": "Opus 5.5 · Best for everyday, complex tasks · $4/$20 per Mtok"
       },
-      "configuredModelId": "6cb6ddd9-32a9-4882-a20a-d9c773637fca",
-      "configuredAt": 1794534812558
+      "configuredModelId": "404b778a-d1cb-479d-9601-417c5744571b",
+      "configuredAt": 1795570413317
     }
   ],
   "backends": {
