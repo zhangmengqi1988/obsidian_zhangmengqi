@@ -36,6 +36,20 @@
             }
           },
           {
+            "id": "5d7776554fc54318",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "孙宇晨很多人遇到困难自怨自艾我没考上好大学上了三本我这辈子都没戏了我是个烂人我父母早亡只能自暴自弃.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "孙宇晨很多人遇到困难自怨自艾我没考上好大学上了三本我这辈子都没戏了我是个烂人我父母早亡只能自暴自弃"
+            }
+          },
+          {
             "id": "4c49b51f2c56ff46",
             "type": "leaf",
             "state": {
@@ -50,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -224,7 +238,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 273
+    "width": 602.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -246,6 +260,9 @@
   },
   "active": "ae8b79377d4aae22",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/agent__这篇文章里的突破增长率的预期是什么意思@20261126_182801.md",
+    "原始资料/每日笔记/2026/11月.md",
+    "孙宇晨很多人遇到困难自怨自艾我没考上好大学上了三本我这辈子都没戏了我是个烂人我父母早亡只能自暴自弃.md",
     "copilot/skills/json-canvas/SKILL.md",
     "copilot/skills/json-canvas/LICENSE",
     "copilot/skills/json-canvas/references/EXAMPLES.md",
@@ -280,7 +297,6 @@
     "未命名 9.md",
     "原始资料/剪藏/大模型微调方法.md",
     "原始资料/剪藏/炒股周期论.md",
-    "原始资料/每日笔记/2026/11月.md",
     "原始资料/截图笔记/道氏理论.md",
     "原始资料/截图笔记/道氏理论1文字稿.md",
     "未命名 8.md",
@@ -290,8 +306,6 @@
     "2026-10-19.md",
     "原始资料/心理学和行为科学/斯坦福大学：缺乏主体性，人就会紧张.md",
     "未命名 6.md",
-    "未命名 5.md",
-    "原始资料/心理学和行为科学/恐惧.md",
     "未命名.canvas"
   ]
 }
