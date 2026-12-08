@@ -50,6 +50,90 @@
             }
           },
           {
+            "id": "09a7a922d41595a1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名 10.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名 10"
+            }
+          },
+          {
+            "id": "245e564606caaa34",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名 11.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名 11"
+            }
+          },
+          {
+            "id": "cfb54bc124cc40de",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "原始资料/每日笔记/2026/12月.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "12月"
+            }
+          },
+          {
+            "id": "3b2077488a35397b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名 12.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名 12"
+            }
+          },
+          {
+            "id": "62ea7a16c68d4250",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名 13.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名 13"
+            }
+          },
+          {
+            "id": "5270c5e152f02ae2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名 14.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名 14"
+            }
+          },
+          {
             "id": "4c49b51f2c56ff46",
             "type": "leaf",
             "state": {
@@ -64,7 +148,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -257,10 +341,15 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "5d7776554fc54318",
+  "active": "5270c5e152f02ae2",
   "lastOpenFiles": [
-    "原始资料/每日笔记/2026/11月.md",
     "原始资料/每日笔记/2026/12月.md",
+    "未命名 14.md",
+    "未命名 13.md",
+    "未命名 12.md",
+    "未命名 11.md",
+    "未命名 10.md",
+    "原始资料/每日笔记/2026/11月.md",
     "孙宇晨很多人遇到困难自怨自艾我没考上好大学上了三本我这辈子都没戏了我是个烂人我父母早亡只能自暴自弃.md",
     "copilot/copilot-conversations/agent__这篇文章里的突破增长率的预期是什么意思@20261126_182801.md",
     "copilot/skills/json-canvas/SKILL.md",
@@ -300,11 +389,6 @@
     "原始资料/截图笔记/道氏理论.md",
     "原始资料/截图笔记/道氏理论1文字稿.md",
     "未命名 8.md",
-    "未命名 7.md",
-    "原始资料/技术/java/响应式和非响应式的本质区别.md",
-    "原始资料/每日笔记/2026/10月.md",
-    "2026-10-19.md",
-    "原始资料/心理学和行为科学/斯坦福大学：缺乏主体性，人就会紧张.md",
     "未命名.canvas"
   ]
 }
