@@ -134,6 +134,20 @@
             }
           },
           {
+            "id": "7eb0e4051f54976c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "100种提高你理解力的方法收藏版.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "100种提高你理解力的方法收藏版"
+            }
+          },
+          {
             "id": "4c49b51f2c56ff46",
             "type": "leaf",
             "state": {
@@ -148,7 +162,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -341,10 +355,12 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "5270c5e152f02ae2",
+  "active": "7eb0e4051f54976c",
   "lastOpenFiles": [
-    "原始资料/每日笔记/2026/12月.md",
     "未命名 14.md",
+    "100种提高你理解力的方法收藏版.md",
+    "原始资料/附件/wechat_img_1796780990083_291.jpg",
+    "原始资料/每日笔记/2026/12月.md",
     "未命名 13.md",
     "未命名 12.md",
     "未命名 11.md",
@@ -382,13 +398,11 @@
     "原始资料/附件/Pasted image 20261114161936.png",
     "原始资料/附件/Pasted image 20261114161839.png",
     "原始资料/附件/Pasted image 20261114161513.png",
-    "原始资料/附件/Pasted image 20261114161421.png",
     "未命名 9.md",
     "原始资料/剪藏/大模型微调方法.md",
     "原始资料/剪藏/炒股周期论.md",
     "原始资料/截图笔记/道氏理论.md",
     "原始资料/截图笔记/道氏理论1文字稿.md",
-    "未命名 8.md",
     "未命名.canvas"
   ]
 }
