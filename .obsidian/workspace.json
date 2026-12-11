@@ -8,272 +8,161 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7673cf194f97d0d6",
-            "type": "leaf",
-            "state": {
-              "type": "bases",
-              "state": {
-                "file": "未命名 4.base",
-                "viewName": "表格"
-              },
-              "icon": "lucide-table",
-              "title": "未命名 4"
-            }
-          },
-          {
-            "id": "f5c3c2cacc2abb4f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DailyTasks/2026/8月.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "8月"
-            }
-          },
-          {
-            "id": "300f31b5b6b84df2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DailyTasks/2026/8月.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "8月"
-            }
-          },
-          {
-            "id": "6c5d9b969498ebfe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DailyTasks/2026/8月.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "8月"
-            }
-          },
-          {
-            "id": "15feca53000c1b8c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Clippings/手捏一个 vibe coding 面试专用方法论.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "手捏一个 vibe coding 面试专用方法论"
-            }
-          },
-          {
-            "id": "8b1140871ba09036",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "做支付系统要注意的几个技术决策.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "做支付系统要注意的几个技术决策"
-            }
-          },
-          {
-            "id": "e3b7ec9f5ba62eba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "红利估值的误区99的人都搞错了简单说红利10.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "红利估值的误区99的人都搞错了简单说红利10"
-            }
-          },
-          {
-            "id": "19d9fe4dee49aa32",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "一文看懂清结算模块设计从业务需求和设计落地.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "一文看懂清结算模块设计从业务需求和设计落地"
-            }
-          },
-          {
             "id": "d898df4045b2ffcc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名 5.md",
+                "file": "原始资料/每日笔记/2026/11月.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名 5"
+              "title": "11月"
             }
           },
           {
-            "id": "2237e4bb85167aa7",
+            "id": "23cc3859aa09f614",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "请设计一个Java项目组件SpringBootStarter全解析与案例应用建议收藏.md",
+                "file": "原始资料/每日笔记/2026/11月.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "请设计一个Java项目组件SpringBootStarter全解析与案例应用建议收藏"
+              "title": "11月"
             }
           },
           {
-            "id": "439fad2793680eb3",
+            "id": "5d7776554fc54318",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "架构设计积分系统.md",
+                "file": "原始资料/每日笔记/2026/12月.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "架构设计积分系统"
+              "title": "12月"
             }
           },
           {
-            "id": "1ccd1a70cea75176",
+            "id": "09a7a922d41595a1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "单点登录SSO原理详解CASOAuth2OIDC一次讲清.md",
+                "file": "未命名 10.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "单点登录SSO原理详解CASOAuth2OIDC一次讲清"
+              "title": "未命名 10"
             }
           },
           {
-            "id": "abb2ddc0d1972ca9",
+            "id": "245e564606caaa34",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名.md",
+                "file": "未命名 11.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "未命名 11"
             }
           },
           {
-            "id": "2be73602205767f9",
+            "id": "cfb54bc124cc40de",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名 1.md",
+                "file": "原始资料/每日笔记/2026/12月.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名 1"
+              "title": "12月"
             }
           },
           {
-            "id": "7a83ee197a4210ff",
+            "id": "3b2077488a35397b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名 3.md",
+                "file": "未命名 12.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名 3"
+              "title": "未命名 12"
             }
           },
           {
-            "id": "d5cd29c18069d363",
+            "id": "62ea7a16c68d4250",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名 4.md",
+                "file": "未命名 13.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名 4"
+              "title": "未命名 13"
             }
           },
           {
-            "id": "580083a70afa5f07",
+            "id": "5270c5e152f02ae2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名 5.md",
+                "file": "未命名 14.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名 5"
+              "title": "未命名 14"
             }
           },
           {
-            "id": "40138f9290a34c98",
+            "id": "7eb0e4051f54976c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名 6.md",
+                "file": "原始资料/每日笔记/2026/12月.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名 6"
+              "title": "12月"
             }
           },
           {
-            "id": "acd07d7a65b62982",
+            "id": "4c49b51f2c56ff46",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未命名 7.md",
+                "file": "未命名 9.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名 7"
+              "title": "未命名 9"
             }
           }
         ],
-        "currentTab": 18
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -293,7 +182,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -323,7 +212,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "书签"
             }
@@ -348,7 +240,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "请设计一个Java项目组件SpringBootStarter全解析与案例应用建议收藏.md",
+                "file": "未命名 5.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -358,7 +250,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "请设计一个Java项目组件SpringBootStarter全解析与案例应用建议收藏 的反向链接列表"
+              "title": "未命名 5 的反向链接列表"
             }
           },
           {
@@ -367,12 +259,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "请设计一个Java项目组件SpringBootStarter全解析与案例应用建议收藏.md",
+                "file": "未命名 5.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "请设计一个Java项目组件SpringBootStarter全解析与案例应用建议收藏 的出链列表"
+              "title": "未命名 5 的出链列表"
             }
           },
           {
@@ -410,25 +302,44 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "请设计一个Java项目组件SpringBootStarter全解析与案例应用建议收藏.md",
+                "file": "原始资料/截图笔记/道氏理论.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "请设计一个Java项目组件SpringBootStarter全解析与案例应用建议收藏 的大纲"
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "ae8b79377d4aae22",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-agent-chat-view",
+              "state": {},
+              "icon": "copilot-agent",
+              "title": "Copilot Chat"
+            }
+          },
+          {
+            "id": "e57fdb3f10a4914f",
+            "type": "leaf",
+            "state": {
+              "type": "notebooklm-webview",
+              "state": {},
+              "icon": "book-open",
+              "title": "NotebookLM"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 602.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "copilot:Open Copilot Agent Chat": false,
       "star-notebooklm:Send to NotebookLM": false,
       "star-notebooklm:Open NotebookLM": false,
       "media-extended:打开媒体库": false,
@@ -440,25 +351,44 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "github-sync:Sync with Remote": false
+      "github-sync:Sync with Remote": false,
+      "copilot:Open Copilot Chat": false
     }
   },
-  "active": "acd07d7a65b62982",
+  "active": "7eb0e4051f54976c",
   "lastOpenFiles": [
+    "copilot/skills/json-canvas/SKILL.md",
+    "copilot/skills/json-canvas/LICENSE",
+    "copilot/skills/json-canvas/references/EXAMPLES.md",
+    "copilot/skills/json-canvas/references",
+    "copilot/skills/json-canvas",
+    "copilot/skills/obsidian-bases/SKILL.md",
+    "copilot/skills/obsidian-bases/LICENSE",
+    "copilot/skills/obsidian-bases/references/EXAMPLES.md",
+    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
+    "copilot/skills/obsidian-bases/references",
+    "copilot/skills/obsidian-bases",
+    "100种提高你理解力的方法收藏版.md",
     "未命名 14.md",
+    "原始资料/附件/wechat_img_1796780990083_291.jpg",
+    "原始资料/每日笔记/2026/12月.md",
     "未命名 13.md",
     "未命名 12.md",
     "未命名 11.md",
     "未命名 10.md",
+    "原始资料/每日笔记/2026/11月.md",
     "孙宇晨很多人遇到困难自怨自艾我没考上好大学上了三本我这辈子都没戏了我是个烂人我父母早亡只能自暴自弃.md",
-    "原始资料/附件/wechat_img_1796780990083_291.jpg",
-    "原始资料/股票/股票大作手回忆录.md",
-    "原始资料/股票",
     "copilot/copilot-conversations/agent__这篇文章里的突破增长率的预期是什么意思@20261126_182801.md",
-    "100种提高你理解力的方法收藏版.md",
-    "原始资料/每日笔记/2026/12月.md",
-    "未命名 9.md",
-    "未命名 8.md",
+    "copilot/skills/obsidian-markdown/SKILL.md",
+    "copilot/skills/obsidian-markdown/LICENSE",
+    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
+    "copilot/skills/obsidian-markdown/references/EMBEDS.md",
+    "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
+    "copilot/skills/obsidian-markdown/references",
+    "copilot/skills/obsidian-markdown",
+    "原始资料/股票/股票大作手回忆录.md",
+    "原始资料/截图笔记/量化理论.md",
+    "原始资料/股票",
     "原始资料/附件/Pasted image 20261115101903.png",
     "原始资料/附件/Pasted image 20261114185657.png",
     "原始资料/附件/Pasted image 20261114172059.png",
@@ -468,29 +398,10 @@
     "原始资料/附件/Pasted image 20261114161936.png",
     "原始资料/附件/Pasted image 20261114161839.png",
     "原始资料/附件/Pasted image 20261114161513.png",
-    "原始资料/每日笔记/2026/11月.md",
-    "原始资料/技术/java/响应式和非响应式的本质区别.md",
-    "原始资料/技术/java",
-    "原始资料/技术",
-    "未命名 7.md",
-    "未命名 6.md",
-    "原始资料/截图笔记/量化理论.md",
-    "2026-10-19.md",
-    "未命名 5.md",
-    "原始资料/心理学和行为科学/斯坦福大学：缺乏主体性，人就会紧张.md",
-    "未命名 4.md",
-    "未命名 3.md",
-    "未命名 1.md",
-    "未命名 2.md",
-    "原始资料/截图笔记/哈佛大学：钱，为什么都流向不缺钱的人.md",
-    "原始资料/每日笔记/2026/10月.md",
-    "原始资料/每日笔记/每日笔记",
-    "原始数据/剪藏",
-    "原始数据",
-    "知识库/输出",
-    "知识库/综合",
-    "知识库/概念",
-    "知识库/摘要",
+    "未命名 9.md",
+    "原始资料/剪藏/大模型微调方法.md",
+    "原始资料/剪藏/炒股周期论.md",
+    "原始资料/截图笔记/道氏理论.md",
     "未命名.canvas"
   ]
 }

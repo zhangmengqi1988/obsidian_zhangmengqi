@@ -31,6 +31,7 @@
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
   "autoAttachActiveNote": true,
+  "noteSelectionToolbar": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -352,10 +353,6 @@
   ],
   "reasoningEffort": "low",
   "verbosity": "medium",
-  "memoryFolderName": "copilot/memory",
-  "enableRecentConversations": true,
-  "maxRecentConversations": 30,
-  "enableSavedMemory": true,
   "quickCommandIncludeNoteContext": true,
   "autoAcceptEdits": false,
   "diffViewMode": "split",
@@ -404,7 +401,7 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Use the default model (currently Opus 5.5) · $4/$20 per Mtok"
+        "description": "Use the default model (currently minimax-m3.1-flash[1m])"
       },
       "configuredModelId": "14d9bf6a-1586-4c54-9f6c-7fb016714eca",
       "configuredAt": 1789631411301
@@ -443,8 +440,8 @@
       "providerId": "9b2a4b16-af19-48f0-baf4-6819e1e4d495",
       "info": {
         "id": "opus",
-        "displayName": "Opus",
-        "description": "Opus 5.5 · Best for everyday, complex tasks · $4/$20 per Mtok"
+        "displayName": "minimax-m3.1-flash",
+        "description": "Custom Opus model"
       },
       "configuredModelId": "404b778a-d1cb-479d-9601-417c5744571b",
       "configuredAt": 1795570413317
@@ -601,18 +598,16 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
-      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4-pro",
-      "deepseek-v4.1-flash",
-      "minimax-m3"
+      "deepseek-v4.1-flash"
     ]
   },
+  "copilotPlusModelChoices": {},
   "connectors": [],
   "customConnectors": [],
   "autoAddActiveContentToContext": true,
   "docProcessorBackend": "plus",
   "miyoConnectionMode": "local",
   "_keychainVaultId": "fa0a207a",
-  "settingsVersion": 16
+  "settingsVersion": 17
 }
