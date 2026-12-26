@@ -30,8 +30,7 @@
   "defaultSaveFolder": "copilot/copilot-conversations",
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
-  "autoAttachActiveNote": true,
-  "noteSelectionToolbar": true,
+  "autoAddActiveContentToContext": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -318,18 +317,15 @@
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": "4.0.20",
-  "lastShownStartupVersion": "4.0.20",
+  "lastDismissedVersion": null,
+  "lastShownStartupVersion": null,
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
   "enableSelfHostMode": false,
   "enableMiyo": false,
-  "enableMiyoSearchSkill": true,
+  "enableMiyoSearchSkill": false,
   "miyoSearchAll": false,
-  "miyoExtraSearchFolders": [],
-  "miyoSearchMaxResults": 20,
-  "miyoSearchMaxVariants": 2,
   "relevantNotesLiveUpdate": true,
   "miyoServerUrl": "",
   "selfHostSearchProvider": "firecrawl",
@@ -338,7 +334,7 @@
   "parallelApiKey": "",
   "exaApiKey": "",
   "supadataApiKey": "",
-  "enableMiyoDocumentProcessing": false,
+  "docProcessorBackend": "plus",
   "enableLexicalBoosts": true,
   "suggestedDefaultCommands": false,
   "autonomousAgentEnabledToolIds": [
@@ -353,6 +349,10 @@
   ],
   "reasoningEffort": "low",
   "verbosity": "medium",
+  "memoryFolderName": "copilot/memory",
+  "enableRecentConversations": true,
+  "maxRecentConversations": 30,
+  "enableSavedMemory": true,
   "quickCommandIncludeNoteContext": true,
   "autoAcceptEdits": false,
   "diffViewMode": "split",
@@ -369,15 +369,15 @@
       }
     },
     "debugFullFrames": true,
-    "offerFeedbackCards": true,
     "notificationSound": true,
     "notificationSoundId": "piano",
+    "welcomeDismissed": true,
     "skills": {
       "folder": "copilot/skills"
     },
     "deviceProfiles": {
       "c3400091-1627-4eab-b550-ae7f15626c42": {
-        "claudeCliPath": "C:\\Users\\SZKJ-JS-13\\AppData\\Local\\Temp\\WinGet\\Anthropic.ClaudeCode.2.1.330\\claude.exe"
+        "claudeCliPath": "C:\\Users\\SZKJ-JS-13\\AppData\\Local\\Microsoft\\WinGet\\Links\\claude.exe"
       }
     }
   },
@@ -401,7 +401,7 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Use the default model (currently minimax-m3.1-flash[1m])"
+        "description": "Use the default model (currently glm-5.2[1m])"
       },
       "configuredModelId": "14d9bf6a-1586-4c54-9f6c-7fb016714eca",
       "configuredAt": 1789631411301
@@ -410,7 +410,7 @@
       "providerId": "9b2a4b16-af19-48f0-baf4-6819e1e4d495",
       "info": {
         "id": "sonnet",
-        "displayName": "DeepSeek V4 flash",
+        "displayName": "qwen3.8-flash",
         "description": "Custom Sonnet model"
       },
       "configuredModelId": "fb581757-e522-4de2-8828-f32a0c64c8d5",
@@ -420,7 +420,7 @@
       "providerId": "9b2a4b16-af19-48f0-baf4-6819e1e4d495",
       "info": {
         "id": "haiku",
-        "displayName": "gpt-6.1-terra",
+        "displayName": "deepseek-v4-flash-0731",
         "description": "Custom Haiku model"
       },
       "configuredModelId": "844ba25e-1163-4bc6-9708-1ad8d850b55c",
@@ -429,22 +429,22 @@
     {
       "providerId": "9b2a4b16-af19-48f0-baf4-6819e1e4d495",
       "info": {
-        "id": "fable",
+        "id": "opus",
         "displayName": "glm-5.2",
-        "description": "Custom Fable model"
+        "description": "Custom Opus model"
       },
-      "configuredModelId": "12a605c6-d2e6-4ae1-9dc1-844bd8eb4cab",
+      "configuredModelId": "3dc4fdcb-f3a5-4ab7-807c-dafbeef44780",
       "configuredAt": 1789645298393
     },
     {
       "providerId": "9b2a4b16-af19-48f0-baf4-6819e1e4d495",
       "info": {
-        "id": "opus",
-        "displayName": "minimax-m3.1-flash",
-        "description": "Custom Opus model"
+        "id": "fable",
+        "displayName": "deepseek-v4.1-flash",
+        "description": "Custom Fable model"
       },
-      "configuredModelId": "404b778a-d1cb-479d-9601-417c5744571b",
-      "configuredAt": 1795570413317
+      "configuredModelId": "12a605c6-d2e6-4ae1-9dc1-844bd8eb4cab",
+      "configuredAt": 1789645298393
     }
   ],
   "backends": {
@@ -479,12 +479,34 @@
         }
       },
       {
+        "id": "kimi-k2.6",
+        "displayName": "Kimi K2.6",
+        "description": "Good for long-running reasoning tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 262144
+        }
+      },
+      {
         "id": "glm-5.2",
         "displayName": "GLM-5.2",
         "description": "A frontier open-weight model.",
         "toolCall": true,
         "reasoning": true,
-        "reasoningEfforts": [],
+        "reasoningEfforts": [
+          "none",
+          "high"
+        ],
         "modalities": {
           "input": [
             "text"
@@ -518,12 +540,57 @@
         }
       },
       {
+        "id": "kimi-k2.7-code",
+        "displayName": "Kimi K2.7 Code",
+        "description": "Optimized for coding tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [
+          "none",
+          "high"
+        ],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 262144
+        }
+      },
+      {
         "id": "deepseek-v4-pro",
         "displayName": "DeepSeek V4 Pro",
         "description": "A top-tier model for the hardest reasoning and agentic tasks.",
         "toolCall": true,
         "reasoning": true,
         "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4-flash-0731",
+        "displayName": "DeepSeek V4 Flash 0731",
+        "description": "The July 2026 DeepSeek V4 Flash snapshot: fast, cheap, and broadly capable.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [
+          "none",
+          "high"
+        ],
         "modalities": {
           "input": [
             "text"
@@ -557,23 +624,25 @@
         }
       },
       {
-        "id": "mimo-v2.6-flash",
-        "displayName": "MiMo V2.6 Flash",
-        "description": "Cost-effective model for everyday use.",
+        "id": "mimo-v2.5",
+        "displayName": "MiMo V2.5",
+        "description": "Cost-effective and capable for everyday use.",
         "toolCall": true,
         "reasoning": true,
-        "reasoningEfforts": [],
+        "reasoningEfforts": [
+          "none",
+          "high"
+        ],
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
           ]
         },
         "limits": {
-          "context": 1048576
+          "context": 262144
         }
       },
       {
@@ -598,16 +667,14 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
+      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4.1-flash"
+      "deepseek-v4-pro",
+      "deepseek-v4.1-flash",
+      "minimax-m3"
     ]
   },
-  "copilotPlusModelChoices": {},
-  "connectors": [],
-  "customConnectors": [],
-  "autoAddActiveContentToContext": true,
-  "docProcessorBackend": "plus",
   "miyoConnectionMode": "local",
   "_keychainVaultId": "fa0a207a",
-  "settingsVersion": 17
+  "settingsVersion": 14
 }
